@@ -14,6 +14,7 @@
 `
 "users": {
  "u1": {
+  "photoUrl": "http://toto.com",
   "name": "Piotr",
   "email": "piotr.fleury@gmail.com",
   "password": "********" // must be encrypted
