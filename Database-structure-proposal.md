@@ -67,7 +67,7 @@ https://firebase.google.com/docs/database/web/structure-data
 "items": {
  "w1": {
    "i1": {
-    "label": "courses",
+    "label": "carottes",
     "quantity": "1.0",
     "unit": "unit"
    },
