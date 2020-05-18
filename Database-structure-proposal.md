@@ -1,3 +1,7 @@
+# Firebase structure documentation
+
+https://firebase.google.com/docs/database/web/structure-data
+
 # Collections
 
 * Users
