@@ -1,4 +1,4 @@
-Firebase events only appear every day.
+Firebase events only appear every 24 hours.
 
 In order to see the events in real time, we need to connect a device to the Firebase Analytics debugview.
 
