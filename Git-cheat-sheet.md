@@ -46,3 +46,25 @@ git commit -m "fix(my_fix): explain the goal of your fix"
 ```
 git push
 ```
+
+## Amend latest commit
+
+**Warning! this modification overrides commit history and is not allowed on develop and master**
+
+1. On your feat of fix branch add your modifications to tracking
+
+```
+git add .
+```
+
+2. Amend your commit
+
+to include modifications and change commit message do
+```
+git commit --amend
+```
+
+to inclide modifications without change commit message do
+```
+git commit --amend --not-edit
+```
