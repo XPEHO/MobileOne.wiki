@@ -4,6 +4,20 @@
 
 Get some cheat notes for useful git commands
 
+## Summary
+
+[List local branches](#list-local-branches)
+
+[Get status of current branch](#get-status-of-current-branch)
+
+[Create a new branch](#create-a-new-branch)
+
+[Commit and push changes](#commit-and-push-changes)
+
+[Amend latest commit](#amend-latest-commit)
+
+[Squash commits](#squash-commits)
+
 ## List local branches
 
 ```
