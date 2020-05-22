@@ -4,6 +4,12 @@
 
 Get some cheat notes for useful git commands
 
+## List local branches
+
+```
+git branch
+```
+
 ## Create a new branch
 
 1. Checkout develop branch
@@ -76,3 +82,80 @@ git commit --amend --not-edit
 ```
 git push -f
 ```
+
+## Squash commits
+
+**Warning! this modification overrides commit history and is not allowed on develop and master**
+
+1. Get commit count between target branch (ex: `develop`) and yours. Pull requests tells you.
+
+2. Start squash
+
+From here let's suppose that we want to squash 5 commits
+
+```
+git rebase -i HEAD~5
+```
+
+3. Squash todo list
+
+rebase command should open an editor as VI, vim or other.
+
+keep "pick" in front of the first commit
+
+remplace "pick" by "s" or "squash" in front of the other ones (from 2 to 5)
+
+*in VI type on "i" key to enter in "insert" mode*
+
+```
+pick 01234 feat(aaa): bla
+pick 12345 feat(bbb): bla bla
+pick 67890 feat(bbb): bla bla bla
+pick 23456 feat(bbb): bla bla bla bla
+pick 34567 feat(bbb): bla bla bla bla bla
+```
+should become
+```
+pick 01234 feat(aaa): bla
+s 12345 feat(bbb): bla bla
+s 67890 feat(bbb): bla bla bla
+s 23456 feat(bbb): bla bla bla bla
+s 34567 feat(bbb): bla bla bla bla bla
+```
+
+One done, save modifications 
+
+* on VI type on "Escape", ":wq", "Enter"*
+
+4. Commit message
+
+Once modifications are saved a second editor should open with all commit messages.
+
+Replace all commit messages by a more comprehensive single one
+
+* on VI double tap on "d" key to delete a full line*
+
+One done save again.
+
+5. Verification
+
+Check your 5 commits became a single one
+
+```
+git status
+```
+
+you should get a message like "1 and 5 commits".
+
+**Warning ! Git tells you to do a git pull. DON'T DO IT ! It will cancel everything you did**
+
+5. Push force
+
+**As you changed the commit history, you must override remote by forcing push => not allowed on develop and master**
+
+To send your squash on remote got
+```
+git push -f
+```
+
+All done !
