@@ -10,6 +10,12 @@ Get some cheat notes for useful git commands
 git branch
 ```
 
+## Get status of current branch
+
+```
+git status
+```
+
 ## Create a new branch
 
 1. Checkout develop branch
