@@ -51,7 +51,7 @@ git push
 
 **Warning! this modification overrides commit history and is not allowed on develop and master**
 
-1. On your feat of fix branch add your modifications to tracking
+1. On your `feat` or `fix` branch add your modifications to tracking
 
 ```
 git add .
