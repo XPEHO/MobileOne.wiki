@@ -68,3 +68,11 @@ to inclide modifications without change commit message do
 ```
 git commit --amend --not-edit
 ```
+
+3. Push force
+
+**As you changed the latest commit, you must override remote by forcing push => not allowed on develop and master**
+
+```
+git push -f
+```
