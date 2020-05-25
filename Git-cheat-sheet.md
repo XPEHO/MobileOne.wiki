@@ -18,6 +18,8 @@ Get some cheat notes for useful git commands
 
 [Squash commits](#squash-commits)
 
+[Rebase current branch](#rebase-current-branch)
+
 ## List local branches
 
 ```
