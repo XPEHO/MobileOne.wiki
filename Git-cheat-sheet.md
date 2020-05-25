@@ -179,3 +179,37 @@ git push -f
 ```
 
 All done !
+
+## Rebase current branch
+
+To retrive latest merged changes on develop you can just rebase your current branch
+
+1. Start by saving your changes. Be sure to commit all changed files on your branch.
+
+2. Synchronize your local repository with the remote
+
+```
+git fetch
+```
+
+3. Start rebasing
+
+```
+git rebase origin/develop
+```
+
+4. If you get some conflict files, manage conflicts manually file by file. If not go to 7.
+
+5. Add managed conflict files to version control
+
+```
+git add .
+```
+
+6. Continue the rebase
+
+```
+git rebase --continue
+```
+
+7. If you get some conflict files return to 4. else you're all done
