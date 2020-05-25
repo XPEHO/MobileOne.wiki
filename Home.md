@@ -1,4 +1,3 @@
-Welcome to the MobileOne wiki!
 
 [database structure propsal page](https://github.com/XPEHO/MobileOne/wiki/Database-structure-proposal)
 
