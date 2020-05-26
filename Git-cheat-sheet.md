@@ -215,3 +215,9 @@ git rebase --continue
 ```
 
 7. If you get some conflict files return to 4. else you're all done
+
+8. If your branch was already pushed on the remote you will have to force push because your local history and the remote one have diverged
+
+```
+git push -f
+```
