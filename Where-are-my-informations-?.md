@@ -1,9 +1,9 @@
 **In this profile page you can :**
 
 - see and change your picture. 
- 1.  if you are connected with your Google/Facebook/Twitter account :
+ 1.  _if you are connected with your Google/Facebook/Twitter account :_
     To change the picture, you must change the photo from the appropriate account.
-1.  if you have created and account : 
+1.  _if you have created and account : _
     To change the picture you can clic on it.
 
 - change your password thank to the link 'change my password'.
