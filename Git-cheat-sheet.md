@@ -20,6 +20,8 @@ Get some cheat notes for useful git commands
 
 [Rebase current branch](#rebase-current-branch)
 
+[Reset local branch to remote](#reset-local-branch-to-remote)
+
 ## List local branches
 
 ```
@@ -220,4 +222,14 @@ git rebase --continue
 
 ```
 git push -f
+```
+
+## Reset local branch to remote
+
+Let's assume you're working on a branche names `feat/unicorn`and you'v already pushed it to origin.
+
+If you want to discard all changes and commits between your local branch and the remote one you can reset it
+
+```
+git reset --hard origin/feat/unicorn
 ```
