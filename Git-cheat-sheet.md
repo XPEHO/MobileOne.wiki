@@ -125,9 +125,9 @@ git rebase -i HEAD~5
 
 rebase command should open an editor as VI, vim or other.
 
-keep "pick" in front of the first commit
+keep `pick` in front of the first commit
 
-remplace "pick" by "s" or "squash" in front of the other ones (from 2 to 5)
+remplace `pick` by `s` or `squash` in front of the other ones (from 2 to 5)
 
 *in VI type on "i" key to enter in "insert" mode*
 
