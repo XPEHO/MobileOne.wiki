@@ -127,7 +127,7 @@ rebase command should open an editor as VI, vim or other.
 
 keep `pick` in front of the first commit
 
-remplace `pick` by `s` or `squash` in front of the other ones (from 2 to 5)
+replace `pick` by `s` or `squash` in front of the other ones (from 2 to 5)
 
 *in VI type on "i" key to enter in "insert" mode*
 
