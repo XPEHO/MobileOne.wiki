@@ -149,7 +149,7 @@ s 34567 feat(bbb): bla bla bla bla bla
 
 One done, save modifications 
 
-* on VI type on `Escape`, `:` `w` `q`, `Enter`*
+**Notice:** on VI type on `Escape`, `:` `w` `q`, `Enter`
 
 4. Commit message
 
@@ -157,7 +157,7 @@ Once modifications are saved a second editor should open with all commit message
 
 Replace all commit messages by a more comprehensive single one
 
-* on VI double tap on `d` key to delete a full line*
+**Notice:** on VI double tap on `d` key to delete a full line
 
 One done save again.
 
