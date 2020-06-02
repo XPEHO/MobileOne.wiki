@@ -129,7 +129,7 @@ keep `pick` in front of the first commit
 
 replace `pick` by `s` or `squash` in front of the other ones (from 2 to 5)
 
-*in VI type on "i" key to enter in "insert" mode*
+*in VI type on `i` key to enter in "insert" mode*
 
 ```
 pick 01234 feat(aaa): bla
@@ -149,7 +149,7 @@ s 34567 feat(bbb): bla bla bla bla bla
 
 One done, save modifications 
 
-* on VI type on "Escape", ":wq", "Enter"*
+* on VI type on `Escape`, `:` `w` `q`, `Enter`*
 
 4. Commit message
 
@@ -157,7 +157,7 @@ Once modifications are saved a second editor should open with all commit message
 
 Replace all commit messages by a more comprehensive single one
 
-* on VI double tap on "d" key to delete a full line*
+* on VI double tap on `d` key to delete a full line*
 
 One done save again.
 
