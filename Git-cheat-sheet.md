@@ -96,7 +96,7 @@ git commit --amend
 
 to inclide modifications without change commit message do
 ```
-git commit --amend --not-edit
+git commit --amend --no-edit
 ```
 
 3. Push force
