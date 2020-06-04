@@ -22,6 +22,8 @@ Get some cheat notes for useful git commands
 
 [Reset local branch to remote](#reset-local-branch-to-remote)
 
+[Checkout file from another revisions or commit or branch](#checkout-file-from-another-revisions-or-commit-or-branch)
+
 ## List local branches
 
 ```
@@ -232,4 +234,10 @@ If you want to discard all changes and commits between your local branch and the
 
 ```
 git reset --hard origin/feat/unicorn
+```
+
+## Checkout file from another revisions or commit or branch
+
+```
+git checkout <revision> -- <filePath>
 ```
