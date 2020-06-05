@@ -96,7 +96,7 @@ to include modifications and change commit message do
 git commit --amend
 ```
 
-to inclide modifications without change commit message do
+to include modifications without change commit message do
 ```
 git commit --amend --no-edit
 ```
